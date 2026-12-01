@@ -9,14 +9,14 @@ const DataLoader = (() => {
     if (cachedData) return cachedData;
 
     try {
-      const response = await fetch("data/konten.json");
+      const response = await fetch("konten.json");
       if (!response.ok) {
         throw new Error(`HTTP error! Status: ${response.status}`);
       }
       cachedData = await response.json();
       return cachedData;
     } catch (error) {
-      console.error("Gagal memuat data/konten.json:", error);
+      console.error("Gagal memuat konten.json:", error);
       throw error;
     }
   }

@@ -242,6 +242,16 @@
     }
   });
 
+  appContainer.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      const interactiveCard = e.target.closest("[data-goto-kategori], [data-hr-id]");
+      if (interactiveCard) {
+        e.preventDefault();
+        interactiveCard.click();
+      }
+    }
+  });
+
   appContainer.addEventListener("change", (e) => {
     if (e.target.id === "filterAgamaSelect") {
       topikFilters.agama = e.target.value;
@@ -283,7 +293,7 @@
           <h2>Gagal Memuat Data Konten</h2>
           <p>
             Pastikan proyek dijalankan melalui server lokal (seperti VS Code Live Server) atau GitHub Pages
-            agar browser mengizinkan pembacaan file <code>data/konten.json</code>.
+            agar browser mengizinkan pembacaan file <code>konten.json</code>.
           </p>
         </div>
       `;

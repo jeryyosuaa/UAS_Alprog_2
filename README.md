@@ -2,18 +2,18 @@
 
 Website edukasi interaktif berbasis **HTML, CSS, dan JavaScript murni (Vanilla JS)** dengan penyimpanan konten terpisah dalam format **JSON**. Dibuat untuk tugas mata kuliah Teknik Informatika.
 
-## Fitur Utama
-- **Beranda & Navigasi Kategori:** Pengantar dan akses cepat ke 6 kategori (Sejarah, Ajaran Pokok, Kitab Suci, Ibadah, Hari Raya, Tokoh) lintas 6 agama di Indonesia.
-- **Detail Topik Interaktif:** Tombol pengalih tampilan antara **Penjelasan Ringkas** dan **Penjelasan Mendalam** lengkap dengan sumber rujukan.
-- **Linimasa Sejarah:** Kronologi peristiwa sejarah yang dapat diklik untuk membaca uraian lengkapnya.
-- **Kalender Hari Raya:** Daftar hari besar keagamaan beserta waktu dan penjelasan makna perayaannya.
-- **Glosarium Pencarian:** Pencarian istilah kunci secara *real-time*.
-- **FAQ Terfilter:** Tanya jawab yang dapat disaring berdasarkan kategori.
-- **Kuis Per Kategori:** Evaluasi pemahaman pilihan ganda dengan umpan balik langsung dan pembahasan jawaban.
-- **Mode Terang & Gelap:** Mendukung pergantian tema dengan penyimpanan preferensi otomatis (`localStorage`).
+## Struktur File (Siap Upload ke Root GitHub Pages)
+Semua file diletakkan sejajar di dalam satu folder agar dapat langsung di-*select all* (`Ctrl+A`) dan diunggah ke halaman utama (*root*) repositori GitHub tanpa perlu menyesuaikan jalur sub-folder:
+- `index.html` — Kerangka utama aplikasi (navigasi, kontainer halaman, toggle tema)
+- `style.css` — Sistem desain, variabel mode terang/gelap, dan komponen UI
+- `responsive.css` — Penyesuaian tampilan tablet & ponsel
+- `data-loader.js` — Pengambilan data `konten.json` dan helper keamanan HTML
+- `views.js` — Render Beranda, Daftar Topik per Kategori, dan Detail Topik (Ringkas/Mendalam)
+- `features.js` — Fitur interaktif: Linimasa, Kalender Hari Raya, Glosarium, FAQ, Kuis
+- `app.js` — Routing SPA berbasis hash (`#`), manajemen tema gelap/terang, inisialisasi
+- `konten.json` — Data terstruktur (12 topik, linimasa, hari raya, glosarium, FAQ, kuis)
 
-## Cara Menjalankan di Komputer Lokal
-Karena menggunakan `fetch('data/konten.json')`, jalankan proyek melalui web server lokal (bukan klik ganda `file://`):
-1. Buka folder proyek di **Visual Studio Code**.
-2. Pasang ekstensi **Live Server**, lalu klik kanan `index.html` → **Open with Live Server**.
-3. Atau gunakan terminal Python: `python -m http.server 8000`, lalu buka `http://localhost:8000`.
+## Cara Publikasi ke GitHub Pages
+1. Ekstrak folder `harmoni-nusantara`.
+2. Buka folder tersebut, blok semua file (`Ctrl + A`), lalu tarik (*drag & drop*) ke repositori GitHub Anda (**Add file → Upload files**) dan klik **Commit changes**.
+3. Masuk ke **Settings → Pages**, pilih Branch **`main`** dan folder **`/ (root)`**, lalu klik **Save**.
