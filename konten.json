@@ -1,0 +1,573 @@
+{
+  "metadata": {
+    "judul": "Harmoni Nusantara: Portal Edukasi 6 Agama di Indonesia",
+    "agama_tercakup": [
+      "Islam",
+      "Kristen Protestan",
+      "Katolik",
+      "Hindu",
+      "Buddha",
+      "Khonghucu"
+    ],
+    "kategori": [
+      {
+        "id": "sejarah",
+        "nama": "Sejarah",
+        "ikon": "🏛️",
+        "deskripsi": "Asal-usul, perkembangan historis, dan perjalanan masuknya tradisi keagamaan."
+      },
+      {
+        "id": "ajaran pokok",
+        "nama": "Ajaran Pokok",
+        "ikon": "🧭",
+        "deskripsi": "Prinsip keyakinan utama, nilai moral, dan pandangan hidup mendasar."
+      },
+      {
+        "id": "kitab suci",
+        "nama": "Kitab Suci",
+        "ikon": "📜",
+        "deskripsi": "Teks-teks suci utama, struktur penulisan, dan kedudukannya bagi umat."
+      },
+      {
+        "id": "ibadah",
+        "nama": "Ibadah",
+        "ikon": "🕊️",
+        "deskripsi": "Praktik peribadatan, ritual sakral, dan tata cara penghayatan iman."
+      },
+      {
+        "id": "hari raya",
+        "nama": "Hari Raya",
+        "ikon": "🗓️",
+        "deskripsi": "Peringatan hari-hari besar keagamaan beserta makna spiritualnya."
+      },
+      {
+        "id": "tokoh",
+        "nama": "Tokoh",
+        "ikon": "👤",
+        "deskripsi": "Figur sentral, pembawa ajaran, maupun pemikir penting dalam sejarah agama."
+      }
+    ]
+  },
+  "topik": [
+    {
+      "id": "islam-sejarah-awal",
+      "agama": "Islam",
+      "judul": "Perkembangan Awal Islam dan Masa Kenabian di Jazirah Arab",
+      "kategori": "sejarah",
+      "tingkat": "dasar",
+      "ringkasan": "Islam lahir pada abad ke-7 Masehi di Makkah melalui wahyu yang diterima Nabi Muhammad SAW, kemudian berkembang pesat setelah peristiwa Hijrah ke Madinah.",
+      "penjelasan": "Sejarah awal Islam bermula pada tahun 610 M ketika Nabi Muhammad SAW menerima wahyu pertama di Gua Hira, Makkah. Pada fase awal di Makkah, dakwah difokuskan pada penanaman tauhid (keesaan Tuhan), keadilan sosial, serta pembebasan dari praktik penindasan. Karena meningkatnya tekanan terhadap komunitas Muslim awal, pada tahun 622 M dilakukan peristiwa Hijrah ke Yatsrib yang kemudian dikenal sebagai Madinah. Peristiwa Hijrah ini menjadi tonggak awal penanggalan Kalender Hijriah. Di Madinah, Nabi Muhammad SAW menyusun Piagam Madinah yang mengatur kehidupan bersama secara damai di tengah masyarakat majemuk lintas suku dan keyakinan.",
+      "sumber": "Sirah Nabawiyah (Ibnu Hisyam); Ensiklopedia Islam Indonesia (Kementerian Agama RI)."
+    },
+    {
+      "id": "islam-rukun-islam",
+      "agama": "Islam",
+      "judul": "Rukun Islam sebagai Fondasi Ibadah Umat Muslim",
+      "kategori": "ibadah",
+      "tingkat": "dasar",
+      "ringkasan": "Rukun Islam terdiri atas lima pilar ibadah utama yang menjadi kerangka pengamalan keimanan seorang Muslim dalam kehidupan sehari-hari.",
+      "penjelasan": "Dalam ajaran Islam, pengamalan ibadah bertumpu pada lima pilar utama yang disebut Rukun Islam. Pertama, mengucapkan dua kalimat syahadat sebagai ikrar kesaksian akan keesaan Allah dan kerasulan Nabi Muhammad SAW. Kedua, mendirikan salat wajib lima waktu sehari semalam sebagai sarana komunikasi langsung seorang hamba dengan Tuhan. Ketiga, menunaikan zakat untuk menyucikan harta sekaligus mewujudkan solidaritas sosial bagi golongan yang berhak menerima. Keempat, menjalankan puasa pada bulan suci Ramadan guna melatih pengendalian diri dan empati. Kelima, menunaikan ibadah haji ke Baitullah di Makkah bagi umat Muslim yang memiliki kemampuan fisik dan finansial.",
+      "sumber": "Shahih al-Bukhari & Shahih Muslim (Hadis Arba'in Nawawi); Buku Pendidikan Agama Islam Kemendikbudristek."
+    },
+    {
+      "id": "protestan-ajaran-kasih",
+      "agama": "Kristen Protestan",
+      "judul": "Konsep Anugerah Keselamatan dan Hukum Kasih dalam Kristen Protestan",
+      "kategori": "ajaran pokok",
+      "tingkat": "dasar",
+      "ringkasan": "Kristen Protestan menekankan bahwa keselamatan manusia merupakan anugerah Allah melalui iman kepada Yesus Kristus, yang diwujudkan lewat kasih kepada Tuhan dan sesama.",
+      "penjelasan": "Inti ajaran Kristen Protestan berakar pada keyakinan akan Allah Tritunggal (Bapa, Anak, dan Roh Kudus) serta karya penebusan Yesus Kristus. Dalam tradisi Reformasi Protestan, dikenal prinsip Sola Gratia (keselamatan semata-mata karena anugerah Allah) dan Sola Fide (pembenaran hanya melalui iman), bukan semata hasil usaha manusia. Iman yang hidup tersebut kemudian diwujudkan dalam ketaatan terhadap Hukum Kasih yang diajarkan Yesus Kristus, yaitu mengasihi Tuhan dengan segenap hati dan mengasihi sesama manusia seperti diri sendiri.",
+      "sumber": "Alkitab Terjemahan Baru (Lembaga Alkitab Indonesia); Dokumen Keesaan Gereja Persekutuan Gereja-Gereja di Indonesia (PGI)."
+    },
+    {
+      "id": "protestan-martin-luther",
+      "agama": "Kristen Protestan",
+      "judul": "Martin Luther dan Gerakan Reformasi Gereja Abad ke-16",
+      "kategori": "tokoh",
+      "tingkat": "lanjut",
+      "ringkasan": "Martin Luther adalah teolog asal Jerman yang memelopori gerakan Reformasi Protestan pada tahun 1517 dengan menekankan otoritas Alkitab dan pembaruan kehidupan gereja.",
+      "penjelasan": "Martin Luther (1483–1546) merupakan seorang biarawan dan guru besar teologi di Universitas Wittenberg, Jerman. Pada 31 Oktober 1517, ia memublikasikan 95 Dalil yang mengajak diskusi teologis mengenai praktik gerejawi pada masanya, khususnya penjualan surat penghapusan siksa (indulgensi). Pemikiran Luther menegaskan prinsip Sola Scriptura, yakni bahwa Alkitab merupakan otoritas tertinggi dalam ajaran iman. Selain menulis karya teologis, Luther juga menerjemahkan Alkitab ke dalam bahasa Jerman agar dapat dibaca dan dipahami secara luas oleh masyarakat umum, yang kelak melahirkan berbagai tradisi gereja Protestan di dunia.",
+      "sumber": "Sejarah Gereja Umum (Dr. Th. van den End); Here I Stand: A Life of Martin Luther (Roland H. Bainton)."
+    },
+    {
+      "id": "katolik-kitab-suci",
+      "agama": "Katolik",
+      "judul": "Kanon Kitab Suci Katolik: Perjanjian Lama dan Perjanjian Baru",
+      "kategori": "kitab suci",
+      "tingkat": "dasar",
+      "ringkasan": "Kitab Suci Gereja Katolik terdiri atas 73 kitab yang terbagi menjadi 46 kitab Perjanjian Lama (termasuk Deuterokanonika) dan 27 kitab Perjanjian Baru.",
+      "penjelasan": "Gereja Katolik mengimani Kitab Suci sebagai Sabda Allah yang dituliskan oleh para penulis suci di bawah ilham Roh Kudus. Kanon Kitab Suci Katolik mencakup 46 kitab Perjanjian Lama—yang di dalamnya terdapat tujuh kitab Deuterokanonika seperti Tobit, Yudit, Kebijaksanaan Salomo, Sirakh, Barukh, 1 Makabe, dan 2 Makabe—serta 27 kitab Perjanjian Baru yang berpusat pada empat Injil (Matius, Markus, Lukas, Yohanes) dan surat-surat para rasul. Dalam ajaran Katolik, Kitab Suci dibaca dan ditafsirkan secara selaras bersama Tradisi Suci di bawah bimbingan Magisterium Gereja.",
+      "sumber": "Katekismus Gereja Katolik (KGK Art. 120–133); Alkitab Deuterokanonika (Lembaga Alkitab Indonesia & KWI)."
+    },
+    {
+      "id": "katolik-tujuh-sakramen",
+      "agama": "Katolik",
+      "judul": "Tujuh Sakramen dalam Kehidupan Liturgi Gereja Katolik",
+      "kategori": "ibadah",
+      "tingkat": "lanjut",
+      "ringkasan": "Tujuh Sakramen adalah tanda-tanda rahmat Allah yang kelihatan dan dilembagakan oleh Kristus untuk menguduskan setiap tahap perjalanan hidup umat Katolik.",
+      "penjelasan": "Dalam tradisi liturgi Gereja Katolik, peribadatan berpusat pada Ekaristi dan Tujuh Sakramen yang dikelompokkan ke dalam tiga kategori. Pertama, Sakramen Inisiasi Kristen yang meliputi Baptis, Krisma (Penguatan), dan Ekaristi. Kedua, Sakramen Penyembuhan yang terdiri atas Tobat (Rekonsiliasi) dan Pengurapan Orang Sakit. Ketiga, Sakramen Pelayanan Persekutuan yang mencakup Imamat (Tahbisan) dan Perkawinan. Melalui perayaan sakramen-sakramen ini, umat Katolik meyakini kehadiran rahmat ilahi yang menyertai pertumbuhan iman dari lahir hingga akhir hayat.",
+      "sumber": "Katekismus Gereja Katolik (KGK Art. 1113–1134); Konstitusi Liturgi Sacrosanctum Concilium."
+    },
+    {
+      "id": "hindu-panca-sradha",
+      "agama": "Hindu",
+      "judul": "Panca Sradha: Lima Keyakinan Dasar dalam Agama Hindu",
+      "kategori": "ajaran pokok",
+      "tingkat": "dasar",
+      "ringkasan": "Panca Sradha adalah lima pokok keyakinan umat Hindu yang meliputi kepercayaan terhadap Brahman, Atman, Karmaphala, Punarbhawa, dan Moksha.",
+      "penjelasan": "Kerangka keyakinan umat Hindu dirumuskan dalam Panca Sradha (lima dasar keimanan). Pertama, Widhi Tattwa (Brahman), keyakinan kepada Tuhan Yang Maha Esa (Sang Hyang Widhi Wasa) sebagai sumber segala sesuatu. Kedua, Atma Tattwa, keyakinan bahwa dalam setiap makhluk hidup terdapat percikan suci Tuhan yang disebut Atman. Ketiga, Karmaphala Tattwa, hukum sebab-akibat yang menegaskan bahwa setiap perbuatan membawa hasil sesuai kualitasnya. Keempat, Punarbhawa (Samsara), keyakinan akan kelahiran kembali jiwa untuk menyempurnakan dharma. Kelima, Moksha, tujuan tertinggi umat Hindu berupa kebebasan abadi dan bersatunya Atman dengan Brahman.",
+      "sumber": "Upadesa tentang Ajaran-Ajaran Agama Hindu (Parisada Hindu Dharma Indonesia / PHDI); Bhagavad Gita."
+    },
+    {
+      "id": "hindu-hari-raya-nyepi",
+      "agama": "Hindu",
+      "judul": "Makna Hari Suci Nyepi dan Catur Brata Penyepian",
+      "kategori": "hari raya",
+      "tingkat": "dasar",
+      "ringkasan": "Hari Suci Nyepi merupakan pergantian Tahun Baru Saka yang dirayakan umat Hindu dengan keheningan total melalui pelaksanaan Catur Brata Penyepian.",
+      "penjelasan": "Nyepi adalah hari raya umat Hindu yang menandai awal Tahun Baru menurut kalender Saka. Sebelum Nyepi, umat Hindu melaksanakan rangkaian upacara penyucian seperti Melasti, Tawur Kesanga, dan Pengerupukan untuk menyelaraskan hubungan antara manusia, alam semesta (Bhuwana Agung), dan diri sendiri (Bhuwana Alit). Pada hari puncak Nyepi selama 24 jam penuh, umat menjalankan Catur Brata Penyepian, yaitu Amati Geni (tidak menyalakan api atau cahaya), Amati Karya (tidak bekerja), Amati Lelungan (tidak bepergian), dan Amati Lelanguan (tidak bersenang-senang). Momentum ini menjadi waktu introspeksi diri dan pemulihan keharmonisan alam.",
+      "sumber": "Keputusan Seminar Kesatuan Tafsir terhadap Aspek-Aspek Agama Hindu (PHDI); Lontar Sundarigama."
+    },
+    {
+      "id": "buddha-sejarah-siddhartha",
+      "agama": "Buddha",
+      "judul": "Perjalanan Siddhartha Gautama Mencapai Penerangan Sempurna",
+      "kategori": "sejarah",
+      "tingkat": "lanjut",
+      "ringkasan": "Siddhartha Gautama meninggalkan kehidupan istana untuk mencari jalan pembebasan dari penderitaan, hingga mencapai Penerangan Sempurna sebagai Buddha di Bodh Gaya.",
+      "penjelasan": "Siddhartha Gautama lahir di Taman Lumbini (kini wilayah Nepal) sebagai pangeran suku Sakya [PERLU VERIFIKASI: tahun kelahiran berkisar antara 563 SM atau 623 SM menurut perbedaan tradisi Theravada dan kajian sejarah]. Setelah menyaksikan empat peristiwa penting—orang tua, orang sakit, orang meninggal, dan seorang pertapa—ia tergerak meninggalkan kemewahan istana pada usia 29 tahun untuk mencari hakikat pembebasan dari penderitaan (dukkha). Setelah enam tahun berlatih pertapaan keras, ia menemukan Jalan Tengah (Majjhima Patipada) yang menghindari ekstrem pemanjaan diri maupun penyiksaan diri. Pada usia 35 tahun, di bawah pohon Bodhi di Bodh Gaya, ia mencapai Penerangan Sempurna (Nibbana) dan dikenal sebagai Buddha Shakyamuni.",
+      "sumber": "Tipitaka Pali (Ariyapariyesana Sutta, Majjhima Nikaya 26); What the Buddha Taught (Walpola Rahula)."
+    },
+    {
+      "id": "buddha-hari-raya-waisak",
+      "agama": "Buddha",
+      "judul": "Tri Suci Waisak: Memperingati Tiga Peristiwa Agung",
+      "kategori": "hari raya",
+      "tingkat": "dasar",
+      "ringkasan": "Hari Raya Waisak memperingati tiga peristiwa agung dalam kehidupan Buddha Gautama yang terjadi pada bulan purnama di bulan Vesakha.",
+      "penjelasan": "Bagi umat Buddha, Hari Raya Waisak (Vesak) memiliki makna yang sangat sakral karena memperingati tiga peristiwa besar sekaligus, sehingga disebut Tri Suci Waisak. Pertama, kelahiran Pangeran Siddhartha Gautama di Taman Lumbini. Kedua, pencapaian Penerangan Sempurna oleh Petapa Gotama menjadi Buddha di Bodh Gaya. Ketiga, wafatnya (Parinibbana) Buddha Gautama di Kusinara pada usia 80 tahun. Di Indonesia, peringatan Waisak secara nasional sering dipusatkan di kawasan Candi Borobudur melalui prosesi pengambilan air berkah, api abadi, meditasi detik-detik Waisak, serta praktik kebajikan seperti pelepasan satwa (fangshen) dan bakti sosial.",
+      "sumber": "Mahaparinibbana Sutta (Digha Nikaya 16); Pedoman Perayaan Waisak Perwakilan Umat Buddha Indonesia (WALUBI)."
+    },
+    {
+      "id": "khonghucu-kitab-suci",
+      "agama": "Khonghucu",
+      "judul": "Si Shu (Kitab Yang Empat) dan Wu Jing (Kitab Yang Lima) dalam Tradisi Ru",
+      "kategori": "kitab suci",
+      "tingkat": "lanjut",
+      "ringkasan": "Kitab suci agama Khonghucu terhimpun dalam Si Shu (Kitab Yang Empat) dan Wu Jing (Kitab Yang Lima) yang memuat ajaran etika, tata krama, dan kebijaksanaan hidup.",
+      "penjelasan": "Dalam tradisi agama Khonghucu (Ru Jiao), pedoman utama ajaran tertulis dalam dua kelompok kitab suci, yakni Si Shu dan Wu Jing. Si Shu (Kitab Yang Empat) terdiri atas Da Xue (Ajaran Besar), Zhong Yong (Tengah Sempurna), Lun Yu (Sabda Suci yang berisi dialog Nabi Kongzi dengan para muridnya), serta Meng Zi (ajaran penerus utama Kongzi). Sementara itu, Wu Jing (Kitab Yang Lima) mencakup Shi Jing (Kitab Sanjak), Shu Jing (Kitab Hikayat), Yi Jing (Kitab Perubahan), Li Jing (Kitab Kesusilaan), dan Chun Qiu (Kitab Sejarah Musim Semi dan Gugur). Seluruh kitab tersebut mengajarkan pembinaan diri, keharmonisan keluarga, dan tata kelola masyarakat yang bermoral.",
+      "sumber": "Kitab Suci Si Shu Terjemahan Bahasa Indonesia (Majelis Tinggi Agama Khonghucu Indonesia / MATAKIN)."
+    },
+    {
+      "id": "khonghucu-tokoh-kongzi",
+      "agama": "Khonghucu",
+      "judul": "Nabi Kongzi (Konfusius) dan Ajaran Kebajikan Ren serta Li",
+      "kategori": "tokoh",
+      "tingkat": "dasar",
+      "ringkasan": "Nabi Kongzi (551–479 SM) adalah guru agung yang mengajarkan pentingnya cinta kasih (Ren), kesusilaan (Li), dan keteladanan moral untuk membangun masyarakat harmonis.",
+      "penjelasan": "Nabi Kongzi atau Konfusius lahir di Negeri Lu (kini Provinsi Shandong, Tiongkok) pada tahun 551 SM. Sepanjang hidupnya, ia mengabdikan diri sebagai pendidik dan pemikir yang menekankan bahwa keharmonisan negara berawal dari pembinaan moral setiap individu (Junzi atau manusia budiman). Dua konsep utama dalam ajarannya adalah Ren (cinta kasih dan peri kemanusiaan) serta Li (tata krama, kesusilaan, dan penghormatan dalam hubungan sosial). Prinsip etika timbal balik yang masyhur darinya berbunyi: 'Apa yang diri sendiri tiada inginkan, janganlah diberikan kepada orang lain.'",
+      "sumber": "Lun Yu (Sabda Suci XV:24); Sejarah dan Ajaran Agama Khonghucu (MATAKIN)."
+    }
+  ],
+  "linimasa": [
+    {
+      "id": "lm-1",
+      "tahun": "Sekitar Abad ke-15 hingga ke-5 SM [PERLU VERIFIKASI]",
+      "agama": "Hindu",
+      "judul": "Penyusunan dan Kodifikasi Weda",
+      "ringkasan": "Teks-teks suci Weda dihimpun sebagai dasar tradisi spiritual dan filsafat Hindu.",
+      "detail": "Kitab-kitab Sruti (Weda) diwariskan secara lisan melalui tradisi resi sebelum dihimpun ke dalam empat bagian utama: Regweda, Samaweda, Yajurweda, dan Atharwaweda. Ajaran ini kemudian berkembang masuk ke Nusantara melalui jalur perdagangan dan kebudayaan pada abad-abad awal Masehi.",
+      "sumber": "Sejarah Kebudayaan Hindu (PHDI)."
+    },
+    {
+      "id": "lm-2",
+      "tahun": "551 SM – 479 SM",
+      "agama": "Khonghucu",
+      "judul": "Masa Hidup dan Pengajaran Nabi Kongzi",
+      "ringkasan": "Nabi Kongzi mengajarkan pembinaan moral dan menghimpun warisan sastra klasik Ru.",
+      "detail": "Lahir di Negeri Lu, Nabi Kongzi menyusun dan mewariskan nilai-nilai kemanusiaan (Ren), kebenaran (Yi), dan kesusilaan (Li) kepada ribuan muridnya, yang kemudian dibukukan dalam Si Shu dan Wu Jing.",
+      "sumber": "Kitab Suci Si Shu (MATAKIN)."
+    },
+    {
+      "id": "lm-3",
+      "tahun": "Sekitar Abad ke-6 SM [PERLU VERIFIKASI]",
+      "agama": "Buddha",
+      "judul": "Pencapaian Penerangan Sempurna Buddha Gautama",
+      "ringkasan": "Siddhartha Gautama mencapai Nibbana di Bodh Gaya dan membabarkan Empat Kebenaran Mulia.",
+      "detail": "Setelah mencapai Penerangan Sempurna di bawah pohon Bodhi, Buddha menyampaikan khotbah pertamanya (Dhammacakkappavattana Sutta) di Taman Rusa Isipatana, Sarnath, yang menjadi awal berdirinya komunitas Sangha.",
+      "sumber": "Tipitaka Pali (Samyutta Nikaya 56.11)."
+    },
+    {
+      "id": "lm-4",
+      "tahun": "Abad ke-1 Masehi",
+      "agama": "Katolik",
+      "judul": "Berdirinya Jemaat Perdana dan Tradisi Apostolik",
+      "ringkasan": "Pewartaan Injil oleh para rasul membentuk komunitas gereja perdana di Yerusalem dan Mediterania.",
+      "detail": "Setelah peristiwa Pentakosta, para rasul mewartakan ajaran Yesus Kristus ke berbagai wilayah Kekaisaran Romawi. Tradisi penggembalaan dari Rasul Petrus dan para rasul lainnya menjadi fondasi struktur Gereja Katolik.",
+      "sumber": "Kisah Para Rasul; Katekismus Gereja Katolik."
+    },
+    {
+      "id": "lm-5",
+      "tahun": "610 M – 622 M",
+      "agama": "Islam",
+      "judul": "Turunnya Wahyu Pertama dan Peristiwa Hijrah",
+      "ringkasan": "Awal risalah Islam di Makkah dan pembentukan masyarakat Madinah.",
+      "detail": "Wahyu pertama Al-Qur'an turun pada tahun 610 M. Dua belas tahun kemudian (622 M), Nabi Muhammad SAW bersama umat Muslim berhijrah ke Madinah dan menetapkan Piagam Madinah sebagai pedoman kerukunan warga.",
+      "sumber": "Sirah Nabawiyah (Ibnu Hisyam)."
+    },
+    {
+      "id": "lm-6",
+      "tahun": "31 Oktober 1517",
+      "agama": "Kristen Protestan",
+      "judul": "Publikasi 95 Dalil Martin Luther",
+      "ringkasan": "Tonggak awal gerakan Reformasi Protestan di Eropa.",
+      "detail": "Martin Luther mengajukan 95 Dalil di Wittenberg yang mendorong pembaruan ajaran gereja berdasarkan otoritas Alkitab (Sola Scriptura) dan keselamatan karena anugerah melalui iman (Sola Gratia, Sola Fide).",
+      "sumber": "Sejarah Gereja Umum (Dr. Th. van den End)."
+    }
+  ],
+  "kalender_hari_raya": [
+    {
+      "id": "hr-1",
+      "nama": "Hari Raya Idulfitri",
+      "agama": "Islam",
+      "waktu": "1 Syawal (Kalender Hijriah) [PERLU VERIFIKASI: tanggal Masehi berubah setiap tahun]",
+      "ringkasan": "Hari kemenangan setelah menjalankan ibadah puasa sebulan penuh di bulan Ramadan.",
+      "penjelasan": "Idulfitri dirayakan umat Muslim dengan mengumandangkan takbir, menunaikan zakat fitrah sebelum salat Id, melaksanakan Salat Idulfitri berjemaah, serta saling memaafkan dan mempererat silaturahmi dengan keluarga maupun tetangga.",
+      "sumber": "Pedoman Ibadah Puasa dan Idulfitri (Kementerian Agama RI)."
+    },
+    {
+      "id": "hr-2",
+      "nama": "Hari Raya Natal",
+      "agama": "Kristen Protestan",
+      "waktu": "25 Desember (Kalender Masehi)",
+      "ringkasan": "Peringatan kelahiran Yesus Kristus sebagai wujud kasih Allah kepada dunia.",
+      "penjelasan": "Umat Kristen Protestan merayakan Natal melalui kebaktian malam Natal dan hari Natal yang diisi pujian, pembacaan kisah kelahiran Yesus dalam Injil, penyalaan lilin sebagai simbol terang Kristus, serta aksi berbagi kasih kepada sesama.",
+      "sumber": "Liturgi Gerejawi Persekutuan Gereja-Gereja di Indonesia (PGI)."
+    },
+    {
+      "id": "hr-3",
+      "nama": "Hari Raya Paskah",
+      "agama": "Katolik",
+      "waktu": "Maret–April (Minggu pertama setelah purnama musim semi) [PERLU VERIFIKASI: tanggal Masehi mengikuti perhitungan kalender liturgi]",
+      "ringkasan": "Puncak tahun liturgi Katolik yang merayakan kebangkitan Yesus Kristus.",
+      "penjelasan": "Paskah didahului oleh masa Prapaskah selama 40 hari dan Pekan Suci (Minggu Palma, Kamis Putih, Jumat Agung, dan Malam Paskah). Perayaan Ekaristi Malam Paskah ditandai dengan pemberkatan api baru, Lilin Paskah, dan pembaruan janji baptis.",
+      "sumber": "Kalender Liturgi Konferensi Waligereja Indonesia (KWI)."
+    },
+    {
+      "id": "hr-4",
+      "nama": "Hari Suci Nyepi",
+      "agama": "Hindu",
+      "waktu": "Tilem Kesanga / Pergantian Tahun Baru Saka [PERLU VERIFIKASI: tanggal Masehi mengikuti kalender Saka]",
+      "ringkasan": "Pergantian Tahun Baru Saka yang diisi dengan penyepian dan pengendalian diri selama 24 jam.",
+      "penjelasan": "Umat Hindu menjalankan Catur Brata Penyepian (Amati Geni, Amati Karya, Amati Lelungan, dan Amati Lelanguan) sebagai momen penyucian batin dan penyelarasan alam semesta, yang keesokan harinya dilanjutkan dengan tradisi Ngembak Geni untuk saling bermaafan.",
+      "sumber": "Parisada Hindu Dharma Indonesia (PHDI)."
+    },
+    {
+      "id": "hr-5",
+      "nama": "Hari Raya Tri Suci Waisak",
+      "agama": "Buddha",
+      "waktu": "Purnama Sidhi di bulan Vesakha (Mei) [PERLU VERIFIKASI: tanggal Masehi mengikuti kalender lunar Buddhis]",
+      "ringkasan": "Peringatan kelahiran, pencapaian Penerangan Sempurna, dan Parinibbana Buddha Gautama.",
+      "penjelasan": "Umat Buddha berkumpul di vihara atau candi untuk melakukan puja bakti, pradaksina (mengelilingi stupa/altar searah jarum jam), bermeditasi menyambut detik-detik puncak purnama, serta mempraktikkan dana paramita (kemurahan hati).",
+      "sumber": "Perwakilan Umat Buddha Indonesia (WALUBI)."
+    },
+    {
+      "id": "hr-6",
+      "nama": "Tahun Baru Imlek (Kongzili)",
+      "agama": "Khonghucu",
+      "waktu": "Tanggal 1 Bulan 1 Kalender Kongzili [PERLU VERIFIKASI: tanggal Masehi mengikuti kalender lunisolar]",
+      "ringkasan": "Perayaan pergantian tahun baru dalam kalender Kongzili sebagai ungkapan syukur kepada Tian.",
+      "penjelasan": "Umat Khonghucu menyambut Tahun Baru Kongzili dengan sembahyang syukur kepada Tian (Tuhan Yang Maha Esa) dan penghormatan kepada leluhur, membersihkan rumah sebagai lambang pembaruan diri, berkumpul bersama keluarga, serta berbagi angpao sebagai simbol sukacita.",
+      "sumber": "Majelis Tinggi Agama Khonghucu Indonesia (MATAKIN)."
+    }
+  ],
+  "glosarium": [
+    {
+      "istilah": "Tauhid",
+      "agama": "Islam",
+      "kategori": "ajaran pokok",
+      "definisi": "Keyakinan fundamental dalam Islam mengenai keesaan Allah SWT sebagai satu-satunya Pencipta dan Pemelihara alam semesta.",
+      "sumber": "Ensiklopedia Islam Indonesia."
+    },
+    {
+      "istilah": "Zakat",
+      "agama": "Islam",
+      "kategori": "ibadah",
+      "definisi": "Kewajiban mengeluarkan sebagian harta tertentu bagi Muslim yang memenuhi syarat (nisab) untuk diberikan kepada golongan yang berhak menerimanya.",
+      "sumber": "Kementerian Agama RI."
+    },
+    {
+      "istilah": "Sola Scriptura",
+      "agama": "Kristen Protestan",
+      "kategori": "kitab suci",
+      "definisi": "Prinsip teologi Reformasi yang menyatakan bahwa Alkitab adalah satu-satunya otoritas tertinggi dan final dalam hal iman dan kehidupan Kristen.",
+      "sumber": "Dokumen Keesaan Gereja PGI."
+    },
+    {
+      "istilah": "Liturgis / Kebaktian",
+      "agama": "Kristen Protestan",
+      "kategori": "ibadah",
+      "definisi": "Tata urutan ibadah jemaat Kristen yang mencakup pujian, doa syafaat, pembacaan Alkitab, dan pemberitaan firman.",
+      "sumber": "Kamus Teologi Kristen."
+    },
+    {
+      "istilah": "Ekaristi",
+      "agama": "Katolik",
+      "kategori": "ibadah",
+      "definisi": "Perayaan sakramen utama dalam Gereja Katolik untuk mengenang pengorbanan dan kebangkitan Yesus Kristus melalui roti dan anggur yang dikonsekrasikan.",
+      "sumber": "Katekismus Gereja Katolik (KGK 1322)."
+    },
+    {
+      "istilah": "Deuterokanonika",
+      "agama": "Katolik",
+      "kategori": "kitab suci",
+      "definisi": "Tujuh kitab dalam Perjanjian Lama Katolik yang diakui sebagai bagian sah dari kanon Kitab Suci sejak Konsili Trente.",
+      "sumber": "Katekismus Gereja Katolik (KGK 120)."
+    },
+    {
+      "istilah": "Karmaphala",
+      "agama": "Hindu",
+      "kategori": "ajaran pokok",
+      "definisi": "Hukum sebab-akibat dalam ajaran Hindu yang menyatakan bahwa setiap perbuatan baik maupun buruk pasti mendatangkan hasil yang setimpal.",
+      "sumber": "Upadesa PHDI."
+    },
+    {
+      "istilah": "Tri Hita Karana",
+      "agama": "Hindu",
+      "kategori": "ajaran pokok",
+      "definisi": "Falsafah hidup harmonis yang bersumber dari tiga hubungan selaras: manusia dengan Tuhan (Parahyangan), sesama manusia (Pawongan), dan alam (Palemahan).",
+      "sumber": "Parisada Hindu Dharma Indonesia."
+    },
+    {
+      "istilah": "Nibbana (Nirwana)",
+      "agama": "Buddha",
+      "kategori": "ajaran pokok",
+      "definisi": "Keadaan terbebas sepenuhnya dari keserakahan, kebencian, kebodohan batin, serta siklus kelahiran kembali (samsara).",
+      "sumber": "Tipitaka Pali."
+    },
+    {
+      "istilah": "Tipitaka",
+      "agama": "Buddha",
+      "kategori": "kitab suci",
+      "definisi": "Kitab suci agama Buddha yang berarti 'Tiga Keranjang', terdiri atas Vinaya Pitaka, Sutta Pitaka, dan Abhidhamma Pitaka.",
+      "sumber": "WALUBI."
+    },
+    {
+      "istilah": "Junzi",
+      "agama": "Khonghucu",
+      "kategori": "ajaran pokok",
+      "definisi": "Konsep manusia budiman atau pribadi luhur dalam ajaran Khonghucu yang senantiasa membina diri dalam kebajikan dan kebenaran.",
+      "sumber": "Kitab Suci Si Shu (Lun Yu)."
+    },
+    {
+      "istilah": "Ren",
+      "agama": "Khonghucu",
+      "kategori": "ajaran pokok",
+      "definisi": "Kebajikan tertinggi dalam ajaran Khonghucu yang bermakna cinta kasih, kemanusiaan, dan empati tulus terhadap sesama.",
+      "sumber": "MATAKIN."
+    }
+  ],
+  "faq": [
+    {
+      "kategori": "sejarah",
+      "agama": "Islam",
+      "pertanyaan": "Mengapa peristiwa Hijrah dijadikan awal penanggalan Kalender Hijriah?",
+      "jawaban": "Peristiwa Hijrah dari Makkah ke Madinah pada tahun 622 M menandai titik balik penting berdirinya masyarakat Muslim yang mandiri dan terlindungi secara hukum melalui Piagam Madinah, sehingga Khalifah Umar bin Khattab menetapkannya sebagai tahun pertama Kalender Hijriah.",
+      "sumber": "Ensiklopedia Islam Indonesia."
+    },
+    {
+      "kategori": "ajaran pokok",
+      "agama": "Kristen Protestan",
+      "pertanyaan": "Apa makna utama dari semboyan Reformasi 'Sola Fide' dan 'Sola Gratia'?",
+      "jawaban": "'Sola Gratia' berarti keselamatan manusia semata-mata adalah pemberian anugerah Allah, sedangkan 'Sola Fide' berarti manusia dibenarkan di hadapan Allah melalui iman kepada Yesus Kristus, yang kemudian berbuah dalam perbuatan kasih.",
+      "sumber": "Dokumen Keesaan Gereja PGI."
+    },
+    {
+      "kategori": "kitab suci",
+      "agama": "Katolik",
+      "pertanyaan": "Apa perbedaan jumlah kitab dalam Alkitab Katolik dengan tradisi Kristen lainnya?",
+      "jawaban": "Alkitab Katolik memuat 73 kitab karena menyertakan 7 kitab Deuterokanonika di bagian Perjanjian Lama (seperti Tobit, Yudit, dan Makabe) sesuai tradisi Septuaginta dan ketetapan kanon Gereja Katolik.",
+      "sumber": "Katekismus Gereja Katolik."
+    },
+    {
+      "kategori": "ibadah",
+      "agama": "Hindu",
+      "pertanyaan": "Apa fungsi sarana bunga, air, dan dupa dalam persembahyangan Hindu?",
+      "jawaban": "Sarana seperti bunga, air suci (tirtha), dan dupa berfungsi sebagai simbol persembahan yang tulus, kesucian pikiran, serta pemusatan konsentrasi umat saat menghaturkan bakti kepada Sang Hyang Widhi Wasa.",
+      "sumber": "Upadesa PHDI."
+    },
+    {
+      "kategori": "hari raya",
+      "agama": "Buddha",
+      "pertanyaan": "Mengapa Hari Raya Waisak disebut sebagai Tri Suci Waisak?",
+      "jawaban": "Karena pada bulan purnama di bulan Vesakha diperingati tiga peristiwa penting dalam kehidupan Buddha Gautama: kelahirannya di Lumbini, pencapaian Penerangan Sempurna di Bodh Gaya, dan wafatnya (Parinibbana) di Kusinara.",
+      "sumber": "WALUBI."
+    },
+    {
+      "kategori": "tokoh",
+      "agama": "Khonghucu",
+      "pertanyaan": "Apakah Nabi Kongzi menciptakan ajaran yang sama sekali baru pada masanya?",
+      "jawaban": "Dalam kitab Lun Yu (VII:1), Nabi Kongzi menyatakan dirinya sebagai penerus dan pelestari nilai-nilai kebijaksanaan para nabi dan raja suci terdahulu agar tetap relevan bagi tatanan moral masyarakat.",
+      "sumber": "Kitab Suci Si Shu (MATAKIN)."
+    }
+  ],
+  "kuis": [
+    {
+      "kategori": "sejarah",
+      "agama": "Islam",
+      "pertanyaan": "Dokumen kesepakatan sosial yang disusun Nabi Muhammad SAW di Madinah untuk mengatur kerukunan antar-golongan dikenal sebagai...",
+      "pilihan": [
+        "Perjanjian Hudaibiyah",
+        "Piagam Madinah",
+        "Deklarasi Makkah",
+        "Risalah Hijriah"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Piagam Madinah (Shahifah Madinah) disusun setelah peristiwa Hijrah sebagai konstitusi sosial yang menjamin hak dan kewajiban seluruh warga Madinah lintas suku dan keyakinan."
+    },
+    {
+      "kategori": "sejarah",
+      "agama": "Buddha",
+      "pertanyaan": "Di tempat manakah Petapa Siddhartha Gautama mencapai Penerangan Sempurna menjadi Buddha?",
+      "pilihan": [
+        "Taman Lumbini",
+        "Kusinara",
+        "Bodh Gaya",
+        "Kapilavastu"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Siddhartha lahir di Taman Lumbini, mencapai Penerangan Sempurna di bawah pohon Bodhi di Bodh Gaya, dan wafat (Parinibbana) di Kusinara."
+    },
+    {
+      "kategori": "ajaran pokok",
+      "agama": "Hindu",
+      "pertanyaan": "Dalam ajaran Panca Sradha agama Hindu, hukum sebab-akibat atas setiap perbuatan manusia disebut...",
+      "pilihan": [
+        "Atma Tattwa",
+        "Karmaphala Tattwa",
+        "Punarbhawa",
+        "Moksha"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Karmaphala berasal dari kata 'karma' (perbuatan) dan 'phala' (hasil/buah), yang mengajarkan bahwa setiap perbuatan membawa konsekuensi yang selaras."
+    },
+    {
+      "kategori": "ajaran pokok",
+      "agama": "Kristen Protestan",
+      "pertanyaan": "Istilah teologis dalam tradisi Protestan yang berarti 'keselamatan semata-mata karena anugerah Allah' adalah...",
+      "pilihan": [
+        "Sola Scriptura",
+        "Sola Gratia",
+        "Soli Deo Gloria",
+        "Imago Dei"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "'Sola Gratia' berarti hanya oleh anugerah, menegaskan bahwa keselamatan adalah pemberian cuma-cuma dari Allah dan bukan hasil jasa manusia."
+    },
+    {
+      "kategori": "kitab suci",
+      "agama": "Katolik",
+      "pertanyaan": "Berapakah jumlah keseluruhan kitab dalam kanon Kitab Suci Gereja Katolik?",
+      "pilihan": [
+        "66 kitab",
+        "70 kitab",
+        "73 kitab",
+        "77 kitab"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Kanon Kitab Suci Katolik terdiri atas 46 kitab Perjanjian Lama (termasuk 7 kitab Deuterokanonika) dan 27 kitab Perjanjian Baru, sehingga berjumlah 73 kitab."
+    },
+    {
+      "kategori": "kitab suci",
+      "agama": "Khonghucu",
+      "pertanyaan": "Kitab dalam kelompok Si Shu yang berisi kumpulan percakapan Nabi Kongzi dengan para muridnya adalah...",
+      "pilihan": [
+        "Lun Yu (Sabda Suci)",
+        "Yi Jing (Kitab Perubahan)",
+        "Shi Jing (Kitab Sanjak)",
+        "Chun Qiu"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Lun Yu (Sabda Suci) merupakan salah satu dari empat kitab utama dalam Si Shu yang merekam dialog dan pengajaran langsung Nabi Kongzi."
+    },
+    {
+      "kategori": "ibadah",
+      "agama": "Islam",
+      "pertanyaan": "Ibadah dalam Rukun Islam yang bertujuan menyucikan harta sekaligus membantu kelompok masyarakat yang membutuhkan adalah...",
+      "pilihan": [
+        "Salat",
+        "Puasa",
+        "Zakat",
+        "Syahadat"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Zakat merupakan kewajiban harta bagi umat Muslim yang memenuhi syarat nisab untuk didistribusikan kepada delapan golongan penerima (asnaf)."
+    },
+    {
+      "kategori": "ibadah",
+      "agama": "Katolik",
+      "pertanyaan": "Manakah yang termasuk ke dalam tiga Sakramen Inisiasi Kristen dalam Gereja Katolik?",
+      "pilihan": [
+        "Baptis, Krisma, dan Ekaristi",
+        "Baptis, Tobat, dan Imamat",
+        "Ekaristi, Perkawinan, dan Krisma",
+        "Tobat, Pengurapan Orang Sakit, dan Baptis"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Tiga Sakramen Inisiasi Kristen dalam Gereja Katolik adalah Sakramen Baptis, Sakramen Krisma (Penguatan), dan Sakramen Ekaristi."
+    },
+    {
+      "kategori": "hari raya",
+      "agama": "Hindu",
+      "pertanyaan": "Pantangan tidak menyalakan api atau cahaya selama pelaksanaan Catur Brata Penyepian disebut...",
+      "pilihan": [
+        "Amati Karya",
+        "Amati Geni",
+        "Amati Lelungan",
+        "Amati Lelanguan"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Amati Geni berarti tidak menyalakan api/lampu serta mengendalikan hawa nafsu (api kemarahan) di dalam diri saat Hari Suci Nyepi."
+    },
+    {
+      "kategori": "hari raya",
+      "agama": "Buddha",
+      "pertanyaan": "Hari Raya Tri Suci Waisak jatuh pada saat bulan purnama di bulan...",
+      "pilihan": [
+        "Magha",
+        "Asadha",
+        "Vesakha",
+        "Kathina"
+      ],
+      "jawaban_benar": 2,
+      "penjelasan": "Waisak diperingati pada saat purnama sidhi di bulan Vesakha dalam penanggalan lunar Buddhis."
+    },
+    {
+      "kategori": "tokoh",
+      "agama": "Kristen Protestan",
+      "pertanyaan": "Pada tanggal 31 Oktober 1517, Martin Luther memublikasikan 95 Dalil di kota...",
+      "pilihan": [
+        "Jenewa",
+        "Wittenberg",
+        "Zurich",
+        "Roma"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Martin Luther mengajar di Universitas Wittenberg, Jerman, dan memublikasikan 95 Dalilnya di kota tersebut pada 31 Oktober 1517."
+    },
+    {
+      "kategori": "tokoh",
+      "agama": "Khonghucu",
+      "pertanyaan": "Konsep kebajikan utama yang diajarkan Nabi Kongzi dengan makna cinta kasih dan peri kemanusiaan adalah...",
+      "pilihan": [
+        "Ren",
+        "Zhi",
+        "Xin",
+        "Wu"
+      ],
+      "jawaban_benar": 0,
+      "penjelasan": "Ren merupakan inti kebajikan moral dalam ajaran Khonghucu yang mencerminkan cinta kasih, kepedulian, dan kemanusiaan sejati."
+    }
+  ]
+}
